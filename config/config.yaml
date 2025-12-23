@@ -1,0 +1,10 @@
+paths:
+  # train_path: "data/twitter_training.csv"
+  # val_path: "data/twitter_validation.csv"
+    train_path: "data/Train.csv"
+    val_path: "data/Valid.csv"
+
+model:
+  dir: "models"
+  model_file: "sentiment_model.joblib"
+  vectorizer_file: "tfidf_vectorizer.joblib"

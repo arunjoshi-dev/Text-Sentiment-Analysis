@@ -1,0 +1,9 @@
+pandas==2.3.3  
+scikit-learn==1.5.2  
+nltk==3.9.1  
+seaborn==0.13.2  
+matplotlib==3.9.2  
+joblib==1.4.2  
+jupyter==1.1.1
+pytest
+emoji==2.12.1
